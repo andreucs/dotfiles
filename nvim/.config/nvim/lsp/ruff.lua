@@ -1,5 +1,5 @@
 return {
     cmd = { 'ruff', 'server' },
-    filestypes = { 'python' },
+    filetypes = { 'python' },
     root_markers = { 'pyproject.toml', 'ruff.toml', '.ruff.toml', '.git' }
 }
